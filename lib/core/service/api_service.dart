@@ -1,8 +1,9 @@
 class ApiService {
-  static const baseUrl = "https://jsonplaceholder.typicode.com";
+  static const baseUrl ="https://trogon.info/task/api";
 
-  // //! Auth
-  // static const loginUrl = "$baseUrl/auth/login/";
-  // static const stafdetails = "$baseUrl/auth/staff-details/";
 
+
+  static const homePageUrl = "$baseUrl/home.php/";
+  static const vedioUrl = "$baseUrl/video_details.php/";
+  static const streakUrl = "$baseUrl/streak.php/";
 }
